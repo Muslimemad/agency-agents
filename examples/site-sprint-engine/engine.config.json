@@ -1,0 +1,39 @@
+{
+  "agency": {
+    "name": "Site Sprint",
+    "legalName": "TODO: Site Sprint legal entity name",
+    "website": "TODO: https://sitesprint.example",
+    "previewBaseUrl": "TODO: https://preview.sitesprint.example",
+    "postalAddress": "TODO: street, city, state ZIP (CAN-SPAM requires a real postal address)",
+    "senderFirstName": "TODO: sender first name",
+    "replyToEmail": "TODO: replies@sitesprint.example",
+    "bookingUrl": "TODO: https://cal.com/sitesprint/15min",
+    "claimBaseUrl": "TODO: https://sitesprint.example/claim"
+  },
+  "offer": {
+    "name": "The Booked-Jobs Website System",
+    "guaranteeDays": 60,
+    "refundDay": 90,
+    "setupWaiverDays": 7,
+    "previewExpiryDays": 14,
+    "tiers": {
+      "core": { "label": "Core", "monthly": 297, "setup": 497 },
+      "growth": { "label": "Growth", "monthly": 497, "setup": 497 },
+      "dominate": { "label": "Dominate", "monthly": 997, "setup": 997 }
+    },
+    "defaultTier": "growth"
+  },
+  "outreach": {
+    "provider": "listkit",
+    "inboxes": 40,
+    "sendsPerInboxPerDay": 25,
+    "sendingDaysPerMonth": 22,
+    "sequenceDays": [0, 3, 7, 12],
+    "minScoreForSpecSite": 60,
+    "minScoreForAuditOnly": 40
+  },
+  "router": {
+    "model": "claude-opus-5-5",
+    "confidenceThreshold": 0.8
+  }
+}

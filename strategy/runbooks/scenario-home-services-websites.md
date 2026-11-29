@@ -10,7 +10,9 @@ You run a productized web agency that sells conversion websites to US home-servi
 
 You want the whole machine, from finding prospects to reporting results, run by agents. Humans only approve at a few gates where the law or real money requires it.
 
-The full offer, copy, sequences and agent prompts live in the companion workflow: [`examples/workflow-home-services-contractor-funnel.md`](../../examples/workflow-home-services-contractor-funnel.md).
+The full offer, copy, sequences and agent prompts live in the companion workflow: [`examples/workflow-home-services-contractor-funnel.md`](../../examples/workflow-home-services-contractor-funnel.md). The runnable engine (ListKit import, scoring, spec sites, campaign export, reply router, fulfillment, QA gate, speed-to-lead, reports) is in [`examples/site-sprint-engine/`](../../examples/site-sprint-engine/README.md).
+
+**Lead source + sending:** the ListKit Bundle supplies owner contacts and the domains, inboxes and Email Engine that send at volume (40 inboxes × 25/day ≈ 1,000 sends/day).
 
 ## The Machine at a Glance
 
@@ -122,11 +124,11 @@ Gate (Evidence Collector + Reality Checker):
 
 ```
 Day 1: Warm-up check
-├── Sending domains warmed ≥ 14 days (start this in Week 1)
+├── ListKit Bundle inboxes ramped up (start in Week 1; 25/inbox/day cap)
 └── Human approves first 25 emails by hand          ← HUMAN GATE
 
-Day 2-5: 50 → 150 new prospects/day
-├── Outbound Strategist → Source + score + dedupe
+Day 2-5: 150 → 1,000 sends/day (ListKit Email Engine, 40 inboxes)
+├── Outbound Strategist → ListKit export → import + score + dedupe
 ├── Frontend Developer (generator) → Spec site per A-tier lead
 ├── Sales Outreach → Send, classify replies, book calls
 ├── Paid Social Strategist → Retarget spec-site visitors
@@ -173,7 +175,7 @@ Monthly:
 
 | Stage | Metric | Starting target | Owner |
 |-------|--------|-----------------|-------|
-| Source | A-tier leads/day | 100+ | Outbound Strategist |
+| Source | New ListKit prospects contacted/day | ~270 (1,000 sends incl. follow-ups) | Outbound Strategist |
 | Outreach | Positive reply rate | 2-4% | Sales Outreach |
 | Spec site | Preview view rate (of delivered) | 25%+ | Experiment Tracker |
 | Convert | Booked call or checkout (of viewers) | 5-10% | Offer & Lead Gen Strategist |

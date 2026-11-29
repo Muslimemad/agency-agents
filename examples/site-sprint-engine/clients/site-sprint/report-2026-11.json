@@ -1,0 +1,1 @@
+{ "_note": "Sample month for the dogfood test. Counts come from simulated traffic; nothing here is a real result.", "nextMonth": ["Fill in real contact details so the QA gate can pass", "Register A2P 10DLC for the Site Sprint texting number", "Point the tracking number's webhooks at the speed-to-lead service"] }

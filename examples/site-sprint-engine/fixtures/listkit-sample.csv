@@ -1,0 +1,9 @@
+First Name,Last Name,Title,Email,Email Status,Company Name,Website,Company Phone,City,State,Industry,# Employees,LinkedIn URL
+Dana,Reyes,Owner,dana@desertflowplumbing.example,Valid,Desert Flow Plumbing,desertflowplumbing.example,(480) 555-0141,Mesa,AZ,Plumbing,8,
+Marcus,Hill,Owner,marcus@coolbreezeac.example,Valid,Cool Breeze Heating & Air,,602-555-0177,Phoenix,AZ,HVAC - Heating & Air Conditioning,6,
+Priya,Natarajan,President,priya@brightlineroofing.example,Valid,Brightline Roofing,https://www.brightlineroofing.example,(512) 555-0102,Austin,TX,Roofing Contractors,22,
+Tom,Baker,General Manager,tom@mrrooter-tempe.example,Valid,Mr. Rooter Plumbing of Tempe,mrrooter-tempe.example,480-555-0188,Tempe,AZ,Plumbing,15,
+Leah,Okafor,Owner,leah@voltworkselectric.example,Valid,VoltWorks Electric,voltworkselectric.example,(214) 555-0123,Plano,TX,Electrical Contractors,4,
+Sam,Ortiz,Owner,sam@bad-address,Invalid,Ortiz Roofing,ortizroofing.example,(214) 555-0150,Dallas,TX,Roofing,5,
+Dana,Reyes,Owner,dana.r@desertflowplumbing.example,Valid,Desert Flow Plumbing LLC,desertflowplumbing.example,(480) 555-0141,Mesa,AZ,Plumbing,8,
+Kim,Lee,Owner,kim@greenleaflawn.example,Valid,Greenleaf Lawn Care,greenleaflawn.example,(480) 555-0190,Chandler,AZ,Landscaping,7,

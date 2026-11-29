@@ -110,7 +110,9 @@ SOURCE ──▶ SCORE ──▶ SPEC SITE ──▶ EMAIL SEQ ──▶ PREVIEW
 
 ### Stage 1 — Source & score (Outbound Strategist)
 
-**Sources:** Google Maps business data from a licensed provider (e.g. Outscraper, Apify actors, or a Places API integration; respect each source's terms), state contractor-license databases, PageSpeed Insights API, a tech-detection lookup, and email finding + verification.
+**Primary source: the ListKit Bundle.** ListKit supplies verified owner/decision-maker contacts at contractor companies (filter by industry, title, location and headcount), and the same bundle's domains, inboxes and Email Engine send the outreach. Export from ListKit, then the engine imports, dedupes, audits each company's website and scores it ([`site-sprint-engine`](site-sprint-engine/README.md)).
+
+**Optional enrichment:** Google Maps rating and review counts from a licensed provider (e.g. Outscraper, Apify actors or the Places API; respect each source's terms), state contractor-license databases and PageSpeed Insights. ListKit records usually lack ratings, so the scorer treats an unknown rating as neutral until you add this.
 
 **ICP scoring (0-100):**
 
@@ -144,7 +146,7 @@ A-tier (≥ 60) gets a spec site. B-tier (40-59) gets the audit-only email. C-ti
 ### Stage 3 — Outreach (Sales Outreach, Legal Compliance Checker)
 
 **Channel rules (non-negotiable):**
-- **Cold email only** for first touch. Use separate sending domains, warmed ≥ 14 days, ≤ 30-40 sends per inbox per day, plain text, a real sender name, the business's physical address and a one-reply opt-out.
+- **Cold email only** for first touch, through the ListKit Bundle's separate sending domains and inboxes (never your main domain). Ramp new inboxes gradually, cap at 25 sends per inbox per day (40 inboxes ≈ 1,000/day), plain text, a real sender name, the business's physical address and a one-reply opt-out.
 - **No cold SMS. No AI-voice or prerecorded cold calls.** Under the TCPA, an AI-generated voice counts as "artificial", and texts and calls to cell phones without prior consent carry per-message statutory damages. Several states (e.g. FL, OK) add stricter rules on top. Texts and calls are fine *after* a prospect books or replies and asks to be called.
 - **Optional human dialer:** a human (you or a hired setter) can call A-tier leads who opened the preview twice. Scrub against the National DNC list first.
 
@@ -340,9 +342,9 @@ If the client connects their field-service software (ServiceTitan, Jobber or Hou
 |-----|--------------|--------------|
 | Orchestration | n8n (self-hosted) | Make, Zapier |
 | Lead + client database | Supabase (Postgres) | Airtable |
-| Maps / business data | Outscraper | Apify, Places API |
-| Email find + verify | Apollo or Hunter + ZeroBounce | Prospeo, NeverBounce |
-| Cold email + warm-up | Instantly | Smartlead |
+| Lead data (owner contacts) | **ListKit Bundle** (credits) | Apollo, Clay |
+| Cold email domains, inboxes + sending | **ListKit Bundle** (domains, inboxes, Email Engine) | Instantly, Smartlead |
+| Maps rating / reviews (optional enrichment) | Outscraper | Apify, Places API |
 | AI steps (personalize, classify, write) | Claude API | — |
 | Spec + client sites | Astro/Next.js template on Vercel | Webflow, WordPress |
 | Booking | Cal.com | Calendly |
@@ -417,14 +419,15 @@ create table leads (
 
 | Step | Monthly volume | Assumption |
 |------|----------------|------------|
-| A-tier leads emailed | 3,000 | ~140/day × 22 sending days |
-| Opened the preview | 600 | 20% of delivered |
-| Booked a call or checked out | 36 | 6% of viewers |
-| New clients | 10 | ~30% close on calls, self-serve counted directly |
-| New MRR | ~$4,500 | blended ~$450/mo |
-| Tool + infra cost | ~$800-1,200/mo | inboxes, data, Twilio, hosting, AI calls |
+| Sends | ~22,000 | 40 ListKit inboxes × 25/day × 22 sending days, follow-ups included |
+| New prospects contacted | ~6,000 | ~3.5 emails per prospect on average across both campaigns; fits within 10,000 ListKit credits |
+| Opened a preview | ~1,200 | 20% of prospects |
+| Booked a call or checked out | ~70 | 6% of viewers |
+| New clients | ~20 | ~30% close on calls, self-serve counted directly |
+| New MRR | ~$9,000 | blended ~$450/mo |
+| Tool + infra cost | ~$900-1,200/mo | ListKit Bundle $597 (per ListKit's docs; check current pricing), Twilio, hosting, AI calls |
 
-At 4% monthly churn, ~10 new clients/month levels off around 250 clients (~$110k MRR). Retention is the business. That's why the Booked-Jobs Report and the guarantee exist.
+Treat these as a ceiling to test against, not a forecast. Deliverability decides how much of the 1,000/day actually lands. At 4% monthly churn, ~20 new clients a month would level off around 500 clients, and fulfillment (onboarding, edits, reports) becomes the constraint well before that. Retention is the business. That's why the Booked-Jobs Report and the guarantee exist.
 
 ---
 
