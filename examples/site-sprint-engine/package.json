@@ -1,0 +1,18 @@
+{
+  "name": "site-sprint-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent-run acquisition + fulfillment engine for the Booked-Jobs Website System (home-service contractors).",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "sprint": "src/cli.mjs" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node src/cli.mjs pipeline --leads fixtures/listkit-sample.csv --out out/demo",
+    "fulfill:site-sprint": "node src/cli.mjs fulfill --client clients/site-sprint --out out/site-sprint",
+    "serve:speed-to-lead": "node src/fulfill/speed-to-lead.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  }
+}

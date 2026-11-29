@@ -1,0 +1,104 @@
+{
+  "client": "site-sprint",
+  "validation": {
+    "ok": false,
+    "missing": [],
+    "placeholders": [
+      "legalName",
+      "state",
+      "postalAddress",
+      "bookingUrl",
+      "phone (fictional 555 number)",
+      "ownerPhone (fictional 555 number)",
+      "ownerEmail (placeholder .example domain)",
+      "domain (placeholder .example domain)",
+      "formEndpoint (placeholder .example domain)"
+    ]
+  },
+  "plan": [
+    {
+      "id": "intake",
+      "owner": "Customer Success Manager",
+      "task": "Chase missing intake: legalName, state, postalAddress, bookingUrl, phone (fictional 555 number), ownerPhone (fictional 555 number), ownerEmail (placeholder .example domain), domain (placeholder .example domain), formEndpoint (placeholder .example domain)",
+      "humanGate": false,
+      "status": "pending"
+    },
+    {
+      "id": "brand",
+      "owner": "UI Designer",
+      "task": "Brand tokens {\"primary\":\"#111827\",\"accent\":\"#22C55E\"} checked for contrast",
+      "humanGate": false,
+      "status": "done"
+    },
+    {
+      "id": "copy",
+      "owner": "Content Creator",
+      "task": "Final copy from template + intake facts only",
+      "humanGate": false,
+      "status": "done"
+    },
+    {
+      "id": "seo",
+      "owner": "SEO Specialist",
+      "task": "Service-area pages: n/a; LocalBusiness schema; GBP categories, services and website link",
+      "humanGate": false,
+      "status": "done"
+    },
+    {
+      "id": "tracking",
+      "owner": "Tracking & Measurement Specialist",
+      "task": "Tracking number (555) 010-0100 forwards to (555) 010-0199; call + form conversion events",
+      "humanGate": false,
+      "status": "pending"
+    },
+    {
+      "id": "a2p",
+      "owner": "Legal Compliance Checker",
+      "task": "Register A2P 10DLC brand + campaign for the texting number (carrier vetting)",
+      "humanGate": true,
+      "status": "pending"
+    },
+    {
+      "id": "speed",
+      "owner": "Agents Orchestrator",
+      "task": "Point Twilio voice + status webhooks and the site form at the speed-to-lead service",
+      "humanGate": false,
+      "status": "pending"
+    },
+    {
+      "id": "build",
+      "owner": "Frontend Developer",
+      "task": "Production build for sitesprint.example",
+      "humanGate": false,
+      "status": "done"
+    },
+    {
+      "id": "qa",
+      "owner": "Evidence Collector",
+      "task": "Screenshots, test call, test form, missed-call text, accessibility scan",
+      "humanGate": false,
+      "status": "pending"
+    },
+    {
+      "id": "gate",
+      "owner": "Reality Checker",
+      "task": "GO / NEEDS WORK",
+      "humanGate": false,
+      "status": "pending"
+    },
+    {
+      "id": "dns",
+      "owner": "Agents Orchestrator",
+      "task": "DNS cutover for sitesprint.example",
+      "humanGate": true,
+      "status": "pending"
+    },
+    {
+      "id": "welcome",
+      "owner": "Customer Success Manager",
+      "task": "Welcome email + what to expect; Day-14 check-in; Day-30 first report",
+      "humanGate": false,
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "clientId": "site-sprint",
+  "kind": "agency",
+  "tier": "growth",
+  "company": "Site Sprint",
+  "legalName": "TODO: Site Sprint legal entity name",
+  "phone": "(555) 010-0100",
+  "ownerPhone": "(555) 010-0199",
+  "ownerEmail": "owner@sitesprint.example",
+  "state": "TODO: state",
+  "domain": "sitesprint.example",
+  "postalAddress": "TODO: street, city, state ZIP",
+  "bookingUrl": "TODO: https://cal.com/sitesprint/15min",
+  "formEndpoint": "https://leads.sitesprint.example/lead",
+  "hours": "Mon-Fri 8am-6pm",
+  "brand": { "primary": "#111827", "accent": "#22C55E" },
+  "avgJobValue": 497,
+  "closeRate": 0.3,
+  "guaranteeTarget": 40,
+  "baselineMonthlyCallsAndLeads": null,
+  "recordCalls": false,
+  "_notes": "Dogfood client: Site Sprint is fulfilled with the same engine it sells. (555) 010-01xx numbers and *.example domains are placeholders on purpose; the QA gate fails until they are replaced with real details."
+}
